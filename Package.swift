@@ -2,17 +2,17 @@
 import PackageDescription
 
 let package = Package(
-    name: "WorldTop10Music",
+    name: "WorldTopMusic",
     platforms: [
         .macOS(.v13)
     ],
     products: [
-        .executable(name: "WorldTop10Music", targets: ["WorldTop10Music"])
+        .executable(name: "WorldTopMusic", targets: ["WorldTopMusic"])
     ],
     targets: [
         .executableTarget(
-            name: "WorldTop10Music",
-            path: "Sources/WorldTop10Music"
+            name: "WorldTopMusic",
+            path: "Sources/WorldTopMusic"
         )
     ]
 )

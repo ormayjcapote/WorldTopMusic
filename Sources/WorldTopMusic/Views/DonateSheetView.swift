@@ -9,7 +9,7 @@ struct DonateSheetView: View {
 
     private var l10n: L10n { L10n(lang: language) }
     private let paypalEmail = "ormayjcapote@gmail.com"
-    private let paypalDonateURL = URL(string: "https://www.paypal.com/donate/?business=ormayjcapote%40gmail.com&no_recurring=0&item_name=Apoyo+al+desarrollador+de+Top+10+Musica+Mundial&currency_code=USD")!
+    private let paypalDonateURL = URL(string: "https://www.paypal.com/donate/?business=ormayjcapote%40gmail.com&no_recurring=0&item_name=Support+WorldTopMusic+for+macOS&currency_code=USD")!
 
     var body: some View {
         VStack(spacing: 18) {
@@ -22,8 +22,8 @@ struct DonateSheetView: View {
                     .font(.title2.bold())
 
                 Text(l10n.t(
-                    "Si disfrutas Top 10 Música Mundial, puedes invitar un café o hacer una donación voluntaria vía PayPal para seguir mejorando la app.",
-                    "If you enjoy World Top Music, you can buy the developer a coffee or make a voluntary PayPal donation to support future updates."
+                    "Si disfrutas WorldTopMusic, puedes invitar un café o hacer una donación voluntaria vía PayPal para seguir mejorando la app.",
+                    "If you enjoy WorldTopMusic, you can buy the developer a coffee or make a voluntary PayPal donation to support future updates."
                 ))
                 .font(.subheadline)
                 .foregroundColor(.secondary)

@@ -2,14 +2,14 @@
 set -e
 cd "$(dirname "$0")"
 
-APP_NAME="WorldTop10Music"
+APP_NAME="WorldTopMusic"
 VERSION="1.0"
 BUILD_DIR="build"
 APP_BUNDLE="$BUILD_DIR/$APP_NAME.app"
 DMG_STAGING="$BUILD_DIR/dmg_staging"
 DMG_NAME="$APP_NAME-$VERSION.dmg"
 DMG_PATH="$BUILD_DIR/$DMG_NAME"
-VOLUME_NAME="Top 10 Musica Mundial"
+VOLUME_NAME="WorldTopMusic"
 
 if [ ! -d "$APP_BUNDLE" ]; then
     echo "No se encontró $APP_BUNDLE. Compilando primero..."

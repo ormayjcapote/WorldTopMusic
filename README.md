@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="Assets/AppIcon.png" width="128" height="128" alt="WorldTop10Music App Icon" />
+  <img src="Assets/AppIcon.png" width="128" height="128" alt="WorldTopMusic App Icon" />
 </p>
 
-<h1 align="center">WorldTop10Music for macOS</h1>
+<h1 align="center">WorldTopMusic for macOS</h1>
 
 <p align="center">
   <strong>Explore real-time global music charts across 29+ countries and play songs instantly on your favorite free or paid streaming service.</strong><br/>
@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Swift-5.8%2B-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift 5.8+" />
   <img src="https://img.shields.io/badge/SwiftUI-Native-007AFF?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI Native" />
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License" />
-  <a href="https://www.paypal.com/donate/?business=ormayjcapote%40gmail.com&no_recurring=0&item_name=Support+WorldTop10Music+for+macOS&currency_code=USD">
+  <a href="https://www.paypal.com/donate/?business=ormayjcapote%40gmail.com&no_recurring=0&item_name=Support+WorldTopMusic+for+macOS&currency_code=USD">
     <img src="https://img.shields.io/badge/Donate-PayPal-00457C?style=flat-square&logo=paypal&logoColor=white" alt="Donate via PayPal" />
   </a>
 </p>
@@ -22,7 +22,7 @@
 ---
 
 <p align="center">
-  <img src="Assets/screenshot.jpg" width="860" alt="WorldTop10Music macOS Screenshot" />
+  <img src="Assets/screenshot.jpg" width="860" alt="WorldTopMusic macOS Screenshot" />
 </p>
 
 ## ✨ Features / Características
@@ -45,20 +45,20 @@
 ## 📦 Installation / Instalación
 
 ### Option 1: Download the `.dmg` Installer (Recommended)
-1. Go to the [**Releases**](../../releases/latest) page and download `WorldTop10Music-1.0.dmg`.
-2. Open the `.dmg` file and drag **WorldTop10Music.app** into your **Applications** folder.
-3. Launch **WorldTop10Music** from Spotlight or Applications.
+1. Go to the [**Releases**](../../releases/latest) page and download `WorldTopMusic-1.0.dmg`.
+2. Open the `.dmg` file and drag **WorldTopMusic.app** into your **Applications** folder.
+3. Launch **WorldTopMusic** from Spotlight or Applications.
 
-> **Note on macOS Gatekeeper**: Since this is an open-source unsigned build, the first time you open it you may need to right-click `WorldTop10Music.app` → **Open** → **Open**.
+> **Note on macOS Gatekeeper**: Since this is an open-source unsigned build, the first time you open it you may need to right-click `WorldTopMusic.app` → **Open** → **Open**.
 
 ### Option 2: Build from Source / Compilar desde el código fuente
 Requires macOS 13.0+ and Xcode Command Line Tools (no full Xcode required):
 
 ```bash
-git clone https://github.com/ormayjcapote/WorldTop10Music.git
-cd WorldTop10Music
+git clone https://github.com/ormayjcapote/WorldTopMusic.git
+cd WorldTopMusic
 ./build.sh
-open build/WorldTop10Music.app
+open build/WorldTopMusic.app
 ```
 
 To generate the `.dmg` installer locally:
@@ -70,10 +70,10 @@ To generate the `.dmg` installer locally:
 
 ## 💖 Support the Developer / Apoya al Desarrollador
 
-If you enjoy **WorldTop10Music**, consider supporting its development with a voluntary donation via PayPal:
+If you enjoy **WorldTopMusic**, consider supporting its development with a voluntary donation via PayPal:
 
 - **PayPal**: `ormayjcapote@gmail.com`
-- [**Donate via PayPal**](https://www.paypal.com/donate/?business=ormayjcapote%40gmail.com&no_recurring=0&item_name=Support+WorldTop10Music+for+macOS&currency_code=USD)
+- [**Donate via PayPal**](https://www.paypal.com/donate/?business=ormayjcapote%40gmail.com&no_recurring=0&item_name=Support+WorldTopMusic+for+macOS&currency_code=USD)
 
 ---
 

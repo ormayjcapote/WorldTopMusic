@@ -1,13 +1,15 @@
 #!/bin/bash
 set -e
+cd "$(dirname "$0")"
 
-APP_NAME="WorldTop10Music"
+APP_NAME="WorldTopMusic"
 BUILD_DIR="build"
 APP_BUNDLE="$BUILD_DIR/$APP_NAME.app"
 CONTENTS_DIR="$APP_BUNDLE/Contents"
 MACOS_DIR="$CONTENTS_DIR/MacOS"
 RESOURCES_DIR="$CONTENTS_DIR/Resources"
 
+rm -rf "$APP_BUNDLE"
 mkdir -p "$MACOS_DIR" "$RESOURCES_DIR"
 
 if [ -f "Assets/AppIcon.icns" ]; then
@@ -22,18 +24,18 @@ swiftc \
     -framework SwiftUI \
     -framework AppKit \
     -framework AVFoundation \
-    Sources/WorldTop10Music/Models/AppPreferences.swift \
-    Sources/WorldTop10Music/Models/Country.swift \
-    Sources/WorldTop10Music/Models/Song.swift \
-    Sources/WorldTop10Music/Models/StreamingService.swift \
-    Sources/WorldTop10Music/Services/ChartService.swift \
-    Sources/WorldTop10Music/Services/AudioPreviewPlayer.swift \
-    Sources/WorldTop10Music/Services/StreamingSyncManager.swift \
-    Sources/WorldTop10Music/Views/SongRowView.swift \
-    Sources/WorldTop10Music/Views/StreamingSheetView.swift \
-    Sources/WorldTop10Music/Views/DonateSheetView.swift \
-    Sources/WorldTop10Music/Views/ContentView.swift \
-    Sources/WorldTop10Music/WorldTop10MusicApp.swift \
+    Sources/WorldTopMusic/Models/AppPreferences.swift \
+    Sources/WorldTopMusic/Models/Country.swift \
+    Sources/WorldTopMusic/Models/Song.swift \
+    Sources/WorldTopMusic/Models/StreamingService.swift \
+    Sources/WorldTopMusic/Services/ChartService.swift \
+    Sources/WorldTopMusic/Services/AudioPreviewPlayer.swift \
+    Sources/WorldTopMusic/Services/StreamingSyncManager.swift \
+    Sources/WorldTopMusic/Views/SongRowView.swift \
+    Sources/WorldTopMusic/Views/StreamingSheetView.swift \
+    Sources/WorldTopMusic/Views/DonateSheetView.swift \
+    Sources/WorldTopMusic/Views/ContentView.swift \
+    Sources/WorldTopMusic/WorldTopMusicApp.swift \
     -o "$MACOS_DIR/$APP_NAME"
 
 cat > "$CONTENTS_DIR/Info.plist" <<EOF
@@ -46,9 +48,9 @@ cat > "$CONTENTS_DIR/Info.plist" <<EOF
     <key>CFBundleIconFile</key>
     <string>AppIcon</string>
     <key>CFBundleIdentifier</key>
-    <string>com.local.WorldTop10Music</string>
+    <string>com.ormayjcapote.WorldTopMusic</string>
     <key>CFBundleName</key>
-    <string>Top 10 Música Mundial</string>
+    <string>WorldTopMusic</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
