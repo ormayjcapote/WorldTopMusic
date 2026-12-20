@@ -21,6 +21,10 @@
 
 ---
 
+<p align="center">
+  <img src="Assets/screenshot.jpg" width="860" alt="WorldTop10Music macOS Screenshot" />
+</p>
+
 ## ✨ Features / Características
 
 - 🌍 **Global Real-Time Charts / Rankings Mundiales en Tiempo Real**: Browse official charts from 29+ countries across the Americas, Europe, Asia, Oceania, and Africa — with instant country search and continent filtering.
