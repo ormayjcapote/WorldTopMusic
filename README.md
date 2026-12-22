@@ -11,9 +11,13 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/macOS-13.0%2B-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS 13.0+" />
+  <img src="https://img.shields.io/badge/Arch-Universal%20(Intel%20%2B%20Apple%20Silicon)-1479f2?style=flat-square&logo=apple&logoColor=white" alt="Universal Intel + Apple Silicon" />
   <img src="https://img.shields.io/badge/Swift-5.8%2B-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift 5.8+" />
   <img src="https://img.shields.io/badge/SwiftUI-Native-007AFF?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI Native" />
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License" />
+  <a href="https://ormayjcapote.github.io/#app-worldtopmusic">
+    <img src="https://img.shields.io/badge/All%20Apps-Portal-00c4d6?style=flat-square" alt="All Apps Portal" />
+  </a>
   <a href="https://www.paypal.com/donate/?business=ormayjcapote%40gmail.com&no_recurring=0&item_name=Support+WorldTopMusic+for+macOS&currency_code=USD">
     <img src="https://img.shields.io/badge/Donate-PayPal-00457C?style=flat-square&logo=paypal&logoColor=white" alt="Donate via PayPal" />
   </a>
@@ -38,14 +42,14 @@
 - 🔗 **Native App Sync / Sincronización con tu App Favorita**: Automatically detects installed macOS desktop apps (**Spotify, Apple Music, TIDAL, Deezer**) to open songs via native deep links, plus built-in **Play/Pause, Next & Previous** remote controls for Spotify and Apple Music.
 - 🌗 **Light, Dark & System Themes / Tema Claro, Oscuro y Sistema**: Switch appearance anytime from the toolbar.
 - 🗣️ **Bilingual UI (EN / ES)**: Instant live switching between English and Spanish without restarting.
-- ⚡ **100% Native & Lightweight**: Built purely with SwiftUI, AppKit, and AVFoundation — no Electron, no API keys required.
+- ⚡ **100% Native & Universal (Intel + Apple Silicon)**: Built purely with SwiftUI, AppKit, and AVFoundation as a Universal Binary (`x86_64` + `arm64`) — no Electron, no API keys required.
 
 ---
 
 ## 📦 Installation / Instalación
 
-### Option 1: Download the `.dmg` Installer (Recommended)
-1. Go to the [**Releases**](../../releases/latest) page and download `WorldTopMusic-1.0.dmg`.
+### Option 1: Download the Universal `.dmg` Installer (Recommended — Intel + Apple Silicon)
+1. Go to the [**Releases**](../../releases/latest) page and download `WorldTopMusic-1.0.dmg` (Universal Binary: Intel `x86_64` + Apple Silicon `arm64`).
 2. Open the `.dmg` file and drag **WorldTopMusic.app** into your **Applications** folder.
 3. Launch **WorldTopMusic** from Spotlight or Applications.
 
@@ -80,3 +84,7 @@ If you enjoy **WorldTopMusic**, consider supporting its development with a volun
 ## 📄 License / Licencia
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+---
+
+🌐 **More Free Open-Source macOS Apps / Más apps gratuitas:** [ormayjcapote.github.io](https://ormayjcapote.github.io/)
